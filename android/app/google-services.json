@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "14663038952",
+    "project_id": "expense-x-e70bc",
+    "storage_bucket": "expense-x-e70bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14663038952:android:a486fec14d5f02bf95965d",
+        "android_client_info": {
+          "package_name": "com.example.expense_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTxbNlJRX-0eslCmkSUACyW0IigD626UA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14663038952:android:ae8f5564b2c1abbd95965d",
+        "android_client_info": {
+          "package_name": "dev.moashraf.expensex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTxbNlJRX-0eslCmkSUACyW0IigD626UA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
